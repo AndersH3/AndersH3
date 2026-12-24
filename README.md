@@ -10,7 +10,7 @@
 |---|---|
 | [![Repository card](https://github-readme-stats.vercel.app/api/pin/?username=AndersH3&repo=composite_iq_checked_claims)](https://github.com/AndersH3/composite_iq_checked_claims) |  |
 
-| Contributions | Profile views |
+|  | Profile views |
 |---|---|
-| ![GitHub contributions](https://github.pumbas.net/api/contributions/AndersH3) | ![Profile views](https://komarev.com/ghpvc/?username=AndersH3&style=flat-square) |
+|  | ![Profile views](https://komarev.com/ghpvc/?username=AndersH3&style=flat-square) |
 
