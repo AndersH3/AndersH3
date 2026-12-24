@@ -1,6 +1,12 @@
 
 ![](https://komarev.com/ghpvc/?username=AndersH3)
 ![](https://hit.yhype.me/github/profile?account_id=2658671)
+
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AndersH3&layout=compact)
+
+
+
+
 <!--
 ### Hi there 👋
 **AndersH3/AndersH3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
