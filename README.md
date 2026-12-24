@@ -1,6 +1,6 @@
-| Stats | Most-used languages |
+| | Most-used languages |
 |---|---|
-| [![GitHub stats](https://github-readme-stats.vercel.app/api?username=AndersH3&show_icons=true)](https://github.com/AndersH3) | ![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AndersH3&layout=compact) |
+| | ![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AndersH3&layout=compact) |
 
 
 | Featured repository | Profile views  |
