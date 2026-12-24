@@ -1,6 +1,8 @@
-### Hi there 👋
+
 ![](https://komarev.com/ghpvc/?username=AndersH3)
+![](https://hit.yhype.me/github/profile?account_id=2658671)
 <!--
+### Hi there 👋
 **AndersH3/AndersH3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
