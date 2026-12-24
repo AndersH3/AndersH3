@@ -14,9 +14,9 @@
 ![GitHub contributions](https://github.pumbas.net/api/contributions/AndersH3)
 
 [![Repository card](https://github-readme-stats.vercel.app/api/pin/?username=AndersH3&repo=YOUR-REPO)](https://github.com/AndersH3/YOUR-REPO)
-
+<!--
 [![GitHub trophies](https://github-profile-trophy.vercel.app/?username=AndersH3)](https://github.com/ryo-ma/github-profile-trophy)
-
+-->
 ![Profile views](https://komarev.com/ghpvc/?username=AndersH3&style=flat-square)
 
 
